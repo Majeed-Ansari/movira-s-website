@@ -1,0 +1,33 @@
+[33mcommit f71e0a2e54c5a57a31b287fe2bd4bc10679eee04[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m
+Author: Majeed Ansari <majeedansari1206@gmail.com>
+Date:   Mon Jun 1 10:49:49 2026 +0400
+
+    Latest Movira updates
+
+ app/about/page.tsx                             |  76 [32m+++++++[m
+ app/countries/australia/page.tsx               |  55 [32m+++++[m
+ app/countries/canada/page.tsx                  |  52 [32m+++++[m
+ app/countries/uae/page.tsx                     |  55 [32m+++++[m
+ app/countries/uk/page.tsx                      |  61 [32m++++++[m
+ app/page.tsx                                   |   4 [32m+[m
+ app/reviews/page.tsx                           | 141 [32m++++++++++++[m
+ app/services/page.tsx                          |  89 [32m++++++++[m
+ components/destination/DestinationsSection.tsx | 137 [32m++++[m[31m--------[m
+ components/hero/Hero.tsx                       | 292 [32m+++++++++++[m[31m--------------[m
+ components/movira/TrustPilotBar.tsx            |  31 [32m+++[m
+ components/movira/TrustSection.tsx             | 144 [32m++++++++++++[m
+ components/navbar/Navbar.tsx                   | 113 [32m+++++[m[31m-----[m
+ components/services/ServicesSection.tsx        |  83 [32m++++[m[31m---[m
+ package-lock.json                              |   8 [32m+[m[31m-[m
+ package.json                                   |   2 [32m+[m[31m-[m
+ public/countries/australia.jpg                 | Bin [31m0[m -> [32m88001[m bytes
+ public/countries/canada.jpg                    | Bin [31m0[m -> [32m577183[m bytes
+ public/countries/uae.jpg                       | Bin [31m0[m -> [32m298489[m bytes
+ public/countries/uk.jpg                        | Bin [31m0[m -> [32m132694[m bytes
+ public/services/ai.jpg                         | Bin [31m0[m -> [32m25694[m bytes
+ public/services/business.jpg                   | Bin [31m0[m -> [32m88060[m bytes
+ public/services/hr.jpg                         | Bin [31m0[m -> [32m101109[m bytes
+ public/services/pr.jpg                         | Bin [31m0[m -> [32m34978[m bytes
+ public/services/visitors.jpg                   | Bin [31m0[m -> [32m162876[m bytes
+ public/services/work.jpg                       | Bin [31m0[m -> [32m423579[m bytes
+ 26 files changed, 984 insertions(+), 359 deletions(-)

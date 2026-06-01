@@ -129,13 +129,16 @@ const ServicesSection = () => {
 
                 </p>
 
-                <button className="mt-6 text-cyan-400 font-semibold flex items-center gap-2 group-hover:gap-4 transition-all duration-300">
+                <a
+                  href="/#contact"
+                  className="mt-6 inline-flex items-center gap-2 text-cyan-400 font-semibold group-hover:gap-4 transition-all duration-300"
+                >
 
                   Learn More
 
                   <span>→</span>
 
-                </button>
+                </a>
 
               </div>
 
