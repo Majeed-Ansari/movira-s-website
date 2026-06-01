@@ -1,54 +1,48 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Image from "next/image";
 
 const services = [
   {
-    icon: "🧳",
     title: "Visitor Visa",
+    image: "/services/visitors.jpg",
     description:
-      "Fast and reliable visitor visa solutions for global travel, family visits and short-term international stays.",
+      "Global visitor visa support for tourism, family visits and short-term travel.",
   },
   {
-    icon: "💼",
     title: "Business Visa",
+    image: "/services/business.jpg",
     description:
-      "Business immigration and investor visa pathways for entrepreneurs, startups and corporate expansion.",
+      "Business immigration pathways for entrepreneurs, investors and corporate professionals.",
   },
   {
-    icon: "✈️",
-    title: "Tourist Visa",
-    description:
-      "AI-assisted tourist visa processing helping individuals and families travel worldwide with confidence.",
-  },
-  {
-    icon: "👨‍💼",
-    title: "HR Solutions",
-    description:
-      "Global workforce mobility, recruitment and HR support services for enterprises and growing businesses.",
-  },
-  {
-    icon: "🏢",
     title: "Work Visa",
+    image: "/services/work.jpg",
     description:
-      "Strategic work visa services for professionals, skilled workers and international employment opportunities.",
+      "Professional work visa solutions helping skilled talent relocate globally.",
   },
   {
-    icon: "🌍",
     title: "Permanent Residency",
+    image: "/services/pr.jpg",
     description:
-      "PR and long-term settlement pathways for Canada, Australia, UK and other high-demand destinations.",
+      "Strategic permanent residency pathways for long-term settlement and growth.",
   },
   {
-    icon: "🤖",
-    title: "AI Eligibility Assessment",
+    title: "HR Solutions",
+    image: "/services/hr.jpg",
     description:
-      "AI-powered immigration intelligence analyzing visa eligibility, migration opportunities and approval chances.",
+      "Global workforce mobility, recruitment support and talent relocation services.",
+  },
+  {
+    title: "AI Eligibility Assessment",
+    image: "/services/ai.jpg",
+    description:
+      "AI-powered immigration intelligence analyzing eligibility and migration opportunities.",
   },
 ];
 
 const ServicesSection = () => {
-
   return (
     <section
       id="services"
@@ -102,43 +96,48 @@ const ServicesSection = () => {
               viewport={{ once: true }}
               whileHover={{
                 y: -10,
-                scale: 1.02,
               }}
-              className="group relative bg-white/5 border border-white/10 backdrop-blur-2xl rounded-[35px] p-8 overflow-hidden transition duration-500"
+              className="group overflow-hidden rounded-[35px] bg-white/5 border border-white/10 backdrop-blur-2xl"
             >
 
-              {/* Hover Glow */}
-              <div className="absolute inset-0 bg-gradient-to-br from-blue-500/0 to-cyan-500/0 group-hover:from-blue-500/10 group-hover:to-cyan-500/10 transition duration-500" />
+              {/* Image */}
+              <div className="relative h-64 overflow-hidden">
 
-              {/* Icon */}
-              <div className="relative z-10 w-20 h-20 rounded-3xl bg-gradient-to-r from-blue-500 to-cyan-400 flex items-center justify-center text-4xl mb-8 shadow-2xl shadow-cyan-500/20">
+                <Image
+                  src={service.image}
+                  alt={service.title}
+                  fill
+                  className="object-cover group-hover:scale-110 transition duration-700"
+                />
 
-                {service.icon}
+                <div className="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent" />
 
               </div>
 
-              {/* Title */}
-              <h3 className="relative z-10 text-3xl font-bold text-white mb-6">
+              {/* Content */}
+              <div className="p-8">
 
-                {service.title}
+                <h3 className="text-3xl font-bold text-white mb-4">
 
-              </h3>
+                  {service.title}
 
-              {/* Description */}
-              <p className="relative z-10 text-gray-400 leading-relaxed text-lg">
+                </h3>
 
-                {service.description}
+                <p className="text-gray-400 leading-relaxed">
 
-              </p>
+                  {service.description}
 
-              {/* Learn More */}
-              <button className="relative z-10 mt-8 text-cyan-400 font-semibold flex items-center gap-3 group-hover:gap-5 transition-all duration-300">
+                </p>
 
-                Learn More
+                <button className="mt-6 text-cyan-400 font-semibold flex items-center gap-2 group-hover:gap-4 transition-all duration-300">
 
-                <span>→</span>
+                  Learn More
 
-              </button>
+                  <span>→</span>
+
+                </button>
+
+              </div>
 
             </motion.div>
 

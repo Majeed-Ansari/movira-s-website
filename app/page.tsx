@@ -3,6 +3,8 @@ import Hero from "@/components/hero/Hero";
 import ServicesSection from "@/components/services/ServicesSection";
 import DestinationsSection from "@/components/destination/DestinationsSection";
 import WhyChoose from "@/components/whychoose/WhyChoose";
+import TrustPilotBar from "@/components/movira/TrustPilotBar";
+import TrustSection from "@/components/movira/TrustSection";
 import WhatsAppButton from "@/components/ui/WhatsAppButton";
 import AIEligibility from "@/components/ai/AIEligibility";
 import ConsultationForm from "@/components/forms/ConsultationForm";
@@ -15,6 +17,8 @@ export default function HomePage() {
       <Navbar />
 
       <Hero />
+      <TrustPilotBar />
+      <TrustSection />
 
       <ServicesSection />
 
